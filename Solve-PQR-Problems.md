@@ -8,8 +8,6 @@
                                                           ![Imgur](https://i.imgur.com/8ccFmIA.png)
 + Alas, now it is impossible to check the WoW client for errors, so you delete cache, logs, and wtf folder and try launching one more time;
        ![Imgur](https://i.imgur.com/Tsl7pHj.png)
-+ **IF YOU HAVE WOD HD MODELS, YOU MUST LAUNCH WOW FROM THE ORIGINAL WOW.EXE!!!!!!!!**
-       ![Imgur](https://i.imgur.com/P9x91Im.png)
 + If the problem persists, download and install or update:
   + C++ 2015;
   + Disable startup at system startup: Steam, viber, skype etc.
@@ -19,5 +17,4 @@
     + Avoid raptr.
     + Avoid 3D vision.
   + Download Windows Updates;
-  + Full delete and redownload client from Heroes WoW website;
 + If all this did not help the most reasonable option would be to reinstall Windows! Do not forget to save all your data!  **Important:** It's best to install the system on a clean disc.
