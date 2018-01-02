@@ -1,5 +1,8 @@
-# PQR DarhangeR 1.0.0
+# PQR DarhangeR 1.1.0
+* Released DK Profiles;
+* Improved performence;
 
+# PQR DarhangeR 1.0.0
 * Release Druid Profiles;
 * Release Shaman Profiles;
 * Release Paladin Profiles;
