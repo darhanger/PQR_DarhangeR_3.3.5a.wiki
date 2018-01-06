@@ -1,3 +1,6 @@
+# PQR DarhangeR 1.1.1
+* Fix some errors;
+
 # PQR DarhangeR 1.1.0
 * Released DK Profiles;
 * Improved performence;
