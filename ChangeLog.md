@@ -1,3 +1,7 @@
+# PQR DarhangeR 1.2.0
+* Released Warrior profiles;
+* Released Rogue profiles;
+
 # PQR DarhangeR 1.1.1
 * Fix some errors;
 
