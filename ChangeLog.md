@@ -1,3 +1,10 @@
+# PQR DarhangeR 1.4.0
+* Released Warlock Profile;
+* Released Hunter Profile;
+* Fix errors; 
+* Added autotarget script;
+* Fully reworked all profiles;
+
 # PQR DarhangeR 1.2.0
 * Released Warrior profiles;
 * Released Rogue profiles;
