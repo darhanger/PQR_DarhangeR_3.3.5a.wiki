@@ -1,3 +1,13 @@
+# PQR DarhangeR 1.5.0
+* All Classes Added;
+* Massive update;
+* Updated all profiles;
+* Added custom function to all profiles;
+* Added all useful Racial spells; Undead racial spell will auto using in PvP situations;
+* Added some PvP feature;
+* Reworked all spell scripts - now its work on all clients 3.3.5a depending on the language installed;
+* For best experience when you play heal classes - you need independently set the interest you need to use healing spells;
+
 # PQR DarhangeR 1.4.0
 * Released Warlock Profile;
 * Released Hunter Profile;
