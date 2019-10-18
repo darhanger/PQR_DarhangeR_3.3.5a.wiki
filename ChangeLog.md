@@ -58,6 +58,8 @@
    + Rework some spells;
    + Glyph checking for some spells;
 + **Warrior**:
+   + Rework some spells;
+   + Glyph checking for some spells;
 
 # PQR DarhangeR 1.5.0
 * All Classes Added;
