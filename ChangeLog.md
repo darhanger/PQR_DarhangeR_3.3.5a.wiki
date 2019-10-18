@@ -1,5 +1,27 @@
+# PQR 1.6.2
++ Fix Lua errors;
++ Fix custom function;
+### Class Changes:
++ **Mage**:
+   + Fix bugs with Lua errors;
++ **Priest**:
+   + Inner Fire spam fix;
++ **Rogue**:
+   + Rework some spells;
+   + Fix AOE mode;
+   + Fix massive lua errors;
++ **Shaman**:
+   + Add more usefull Purge script;
++ **Warlock**:
+   + Fix some spells;
+   + Fix rotation;
++ **Warrior**:
+   + Fix some spells;
+   + Fix rotation;
+
 # PQR 1.6.1
 + Fix some bugs;
+
 # PQR 1.6.0
 + Fix some bugs;
 + New AutoTarget Script;
@@ -36,6 +58,7 @@
    + Rework some spells;
    + Glyph checking for some spells;
 + **Warrior**:
+
 # PQR DarhangeR 1.5.0
 * All Classes Added;
 * Massive update;
