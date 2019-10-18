@@ -1,3 +1,41 @@
+# PQR 1.6.1
++ Fix some bugs;
+# PQR 1.6.0
++ Fix some bugs;
++ New AutoTarget Script;
++ Create New Healing engine - wich also heal pets; (TEST);
++ Fixing Valid function;
++ Added more custom functions that will speed up the responsiveness of the program;
++ Added more globals for better performance;
++ Added glyph check function;
++ Added custom class stuff;
+### Class Changes:
++ **Death Knight**:
+   + More changes for better dps when range changing;
++ **Druid**:
+   + Now Healing profiles write in chat: "DO NOT TARGET A FRIENDLY PLAYER!";
++ **Hunter**:
+   + Rework some spells;
+   + Rework timers;
++ **Mage**:
+   + Rework some spells;
+   + Rework timers;
++ **Paladin**:
+   + Small addition changes;
+   + Now Healing profiles write in chat: "DO NOT TARGET A FRIENDLY PLAYER!";
+   + More changes for better dps when range changing;
++ **Priest**:
+   + Now Healing profiles write in chat: "DO NOT TARGET A FRIENDLY PLAYER!";
++ **Rogue**:
+   + Rework some spells;
+   + Rework timers;
++ **Shaman**:
+   + Delete useless spells from priority table;
+   + Now Healing profiles write in chat: "DO NOT TARGET A FRIENDLY PLAYER!";
++ **Warlock**:
+   + Rework some spells;
+   + Glyph checking for some spells;
++ **Warrior**:
 # PQR DarhangeR 1.5.0
 * All Classes Added;
 * Massive update;
