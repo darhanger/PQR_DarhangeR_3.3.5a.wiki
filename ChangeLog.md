@@ -1,3 +1,12 @@
+# PQR 1.6.2.1
++ Fix Lua errors;
++ Add Health and Mana Potion using for all classes;
++ Add Healthstone using for all classes;
++ **Hunter**:
+   + Fixing aspects;
++ **Warlock**:
+   + New Healthstone creating script;
+
 # PQR 1.6.2
 + Fix Lua errors;
 + Fix custom function;
