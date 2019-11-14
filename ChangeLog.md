@@ -1,3 +1,11 @@
+# PQR 1.6.2.2
++ Minor Changing in Paladin rotation;
++ **Hunter**:
+    + Fix Hunter BM rotations;
+    + New Tranquilizing Shot script;
++ **Priest**:
+    + New Dispel from target script;
+
 # PQR 1.6.2.1
 + Fix Lua errors;
 + Add Health and Mana Potion using for all classes;
