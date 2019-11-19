@@ -12,46 +12,54 @@
 <br>
 
 # PQR 1.6.2.2
-### Paladin:
+### Paladin
 + Minor changing;
-### Hunter:
+### Hunter
 + Fix Hunter BM rotations;
 + New Tranquilizing Shot script;
-### Priest:
+### Priest
 + New Dispel from target script;
+<br>
+
 
 # PQR 1.6.2.1
 + Fix Lua errors;
 + Add Health and Mana Potion using for all classes;
 + Add Healthstone using for all classes;
-+ **Hunter**:
-   + Fixing aspects;
-+ **Warlock**:
-   + New Healthstone creating script;
+### Hunter
++ Fixing aspects;
+### Warlock
++ New Healthstone creating script;
+<br>
+
 
 # PQR 1.6.2
 + Fix Lua errors;
 + Fix custom function;
 ### Class Changes:
-+ **Mage**:
-   + Fix bugs with Lua errors;
-+ **Priest**:
-   + Inner Fire spam fix;
-+ **Rogue**:
-   + Rework some spells;
-   + Fix AOE mode;
-   + Fix massive lua errors;
-+ **Shaman**:
-   + Add more usefull Purge script;
-+ **Warlock**:
-   + Fix some spells;
-   + Fix rotation;
-+ **Warrior**:
-   + Fix some spells;
-   + Fix rotation;
+### Mage
++ Fix bugs with Lua errors;
+### Priest
++ Inner Fire spam fix;
+### Rogue
++ Rework some spells;
++ Fix AOE mode;
++ Fix massive lua errors;
+### Shaman
++ Add more usefull Purge script;
+### Warlock
++ Fix some spells;
++ Fix rotation;
+### Warrior
++ Fix some spells;
++ Fix rotation;
+<br>
 
-# PQR 1.6.1
+
+### PQR 1.6.1
 + Fix some bugs;
+<br>
+
 
 # PQR 1.6.0
 + Fix some bugs;
@@ -63,34 +71,36 @@
 + Added glyph check function;
 + Added custom class stuff;
 ### Class Changes:
-+ **Death Knight**:
-   + More changes for better dps when range changing;
-+ **Druid**:
-   + Now Healing profiles write in chat: "DO NOT TARGET A FRIENDLY PLAYER!";
-+ **Hunter**:
-   + Rework some spells;
-   + Rework timers;
-+ **Mage**:
-   + Rework some spells;
-   + Rework timers;
-+ **Paladin**:
-   + Small addition changes;
-   + Now Healing profiles write in chat: "DO NOT TARGET A FRIENDLY PLAYER!";
-   + More changes for better dps when range changing;
-+ **Priest**:
-   + Now Healing profiles write in chat: "DO NOT TARGET A FRIENDLY PLAYER!";
-+ **Rogue**:
-   + Rework some spells;
-   + Rework timers;
-+ **Shaman**:
-   + Delete useless spells from priority table;
-   + Now Healing profiles write in chat: "DO NOT TARGET A FRIENDLY PLAYER!";
-+ **Warlock**:
-   + Rework some spells;
-   + Glyph checking for some spells;
-+ **Warrior**:
-   + Rework some spells;
-   + Glyph checking for some spells;
+### Death Knight:
++ More changes for better dps when range changing;
+### Druid
++ Now Healing profiles write in chat: "DO NOT TARGET A FRIENDLY PLAYER!";
+### Hunter
++ Rework some spells;
++ Rework timers;
+### Mage
++ Rework some spells;
++ Rework timers;
+### Paladin
++ Small addition changes;
++ Now Healing profiles write in chat: "DO NOT TARGET A FRIENDLY PLAYER!";
++ More changes for better dps when range changing;
+### Priest
++ Now Healing profiles write in chat: "DO NOT TARGET A FRIENDLY PLAYER!";
+### Rogue
++ Rework some spells;
++ Rework timers;
+### Shaman
++ Delete useless spells from priority table;
++ Now Healing profiles write in chat: "DO NOT TARGET A FRIENDLY PLAYER!";
+### Warlock
++ Rework some spells;
++ Glyph checking for some spells;
+### Warrior
++ Rework some spells;
++ Glyph checking for some spells;
+<br>
+
 
 # PQR DarhangeR 1.5.0
 * All Classes Added;
@@ -101,6 +111,8 @@
 * Added some PvP feature;
 * Reworked all spell scripts - now its work on all clients 3.3.5a depending on the language installed;
 * For best experience when you play heal classes - you need independently set the interest you need to use healing spells;
+<br>
+
 
 # PQR DarhangeR 1.4.0
 * Released Warlock Profile;
@@ -108,17 +120,25 @@
 * Fix errors; 
 * Added autotarget script;
 * Fully reworked all profiles;
+<br>
+
 
 # PQR DarhangeR 1.2.0
 * Released Warrior profiles;
 * Released Rogue profiles;
+<br>
+
 
 # PQR DarhangeR 1.1.1
 * Fix some errors;
+<br>
+
 
 # PQR DarhangeR 1.1.0
 * Released DK Profiles;
 * Improved performence;
+<br>
+
 
 # PQR DarhangeR 1.0.0
 * Release Druid Profiles;
