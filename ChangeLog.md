@@ -1,10 +1,24 @@
+# PQR 1.6.2.3
+### Death Knight
++ Minor changing;
+### Druid
++ Fix Feral rotations;
+### Hunter
++ Minor changing;
+### Paladin
++ New AoE mode;
+### Shaman
++ New AoE mode;
+<br>
+
 # PQR 1.6.2.2
-+ Minor Changing in Paladin rotation;
-+ **Hunter**:
-    + Fix Hunter BM rotations;
-    + New Tranquilizing Shot script;
-+ **Priest**:
-    + New Dispel from target script;
+### Paladin:
++ Minor changing;
+### Hunter:
++ Fix Hunter BM rotations;
++ New Tranquilizing Shot script;
+### Priest:
++ New Dispel from target script;
 
 # PQR 1.6.2.1
 + Fix Lua errors;
