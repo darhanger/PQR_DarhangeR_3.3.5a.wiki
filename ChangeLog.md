@@ -1,4 +1,5 @@
 # PQR 1.6.2.3
++ Fix all clasess who can heal;
 ### Death Knight
 + Minor changing;
 ### Druid
@@ -7,6 +8,7 @@
 + Minor changing;
 ### Paladin
 + New AoE mode;
++ Heal spells fix;
 ### Shaman
 + New AoE mode;
 <br>
