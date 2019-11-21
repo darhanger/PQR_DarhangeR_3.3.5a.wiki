@@ -1,5 +1,6 @@
 # PQR 1.6.2.3
 + Fix all clasess who can heal;
++ Fix hot keys;
 ### Death Knight
 + Minor changing;
 ### Druid
