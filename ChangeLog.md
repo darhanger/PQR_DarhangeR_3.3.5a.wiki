@@ -1,16 +1,17 @@
 # PQR 1.6.2.3
 + Fix all clasess who can heal;
 + Fix hot keys;
-### Death Knight
+### Class Changes:
+#### Death Knight
 + Minor changing;
-### Druid
+#### Druid
 + Fix Feral rotations;
-### Hunter
+#### Hunter
 + Minor changing;
-### Paladin
+#### Paladin
 + New AoE mode;
 + Heal spells fix;
-### Shaman
+#### Shaman
 + New AoE mode;
 <br>
 
