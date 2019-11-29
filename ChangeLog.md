@@ -1,3 +1,10 @@
+# PQR 1.7
+**IMPORTANT**: This is one of the latest releases, maybe this is one. Only minor edits will be in future.
+
++ Make more simple Racial Spells;
++ Minor edit all class spells and rotations;
+<br>
+
 # PQR 1.6.2.3
 + Fix all clasess who can heal;
 + Fix hot keys;
