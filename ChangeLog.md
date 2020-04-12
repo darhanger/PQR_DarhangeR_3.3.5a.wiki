@@ -1,3 +1,25 @@
+# PQR 1.8
+**IMPORTANT**: This is one of the latest releases, maybe this is one. Only minor edits will be in future.
+
++ Fixes only;
++ Some new stuff;
+<br>
+# PQR 1.7b
+
++ Make more simple Racial Spells;
++ Minor edit all class spells and rotations;
++ "COMB" code for ni emulation;
+### Class Changes:
+#### Death Knight
++ Minor changes;
+#### Druid
++ Minor changes;
+#### Paladin;
++ Change some spells;
+#### Warlock;
++ "COMB" code for ni emulation;
++ Fix Demonolog rotation;
+<br>
 # PQR 1.7
 **IMPORTANT**: This is one of the latest releases, maybe this is one. Only minor edits will be in future.
 
